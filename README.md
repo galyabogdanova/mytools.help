@@ -22,8 +22,6 @@ Where possible, processing happens locally in the browser, so files and text do 
 
 ## Available tools
 
-## Available tools
-
 ### Passwords
 
 * [Password generator](https://password-generator.mytools.help/) — Create a secure random password in your browser.
