@@ -22,27 +22,33 @@ Where possible, processing happens locally in the browser, so files and text do 
 
 ## Available tools
 
-### Text tools
+## Available tools
 
-* Word Counter
-* Character Counter
-* Text Line Counter
-* Estimated Reading Time
-* Duplicate Words Counter
-* Text and Number Shuffle Randomizer
+### Passwords
 
-### SVG and image tools
+* [Password generator](https://password-generator.mytools.help/) — Create a secure random password in your browser.
+* [Hidden password input & copy](https://hidden-password-input-copy.mytools.help/) — Type a secret without displaying it, then copy it.
 
-* SVG to PNG Converter
-* SVG Background Adder
-* SVG Crop Tool
-* Favicon Generator from SVG
+### Gamification
 
-### Random and utility tools
+* [Spinner wheel random picker](https://spinner-wheel-random-picker.mytools.help/) — Use it as a random name picker, decision wheel, or spinner wheel.
 
-* Password Generator
-* Hidden Password Input Copy Tool
-* Spinner Wheel Random Picker
+### Images
+
+* [Favicon generator from SVG](https://favicon-generator-free-online-from-svg.mytools.help/) — Export a complete favicon package from one SVG.
+* [SVG to PNG converter](https://svg-to-png-free-online.mytools.help/) — Export an SVG as a PNG at your chosen size.
+* [Crop SVG](https://crop-svg-free-online.mytools.help/) — Visually crop an SVG and export it as SVG or PNG.
+* [Add background to SVG](https://svg-add-background-free-online.mytools.help/) — Add a color or SVG background and export the result as SVG.
+
+### Text
+
+* [Character counter](https://character-count-online.mytools.help/) — Count characters in text, with or without whitespace.
+* [Line counter](https://text-line-count-free-online.mytools.help/) — Count text lines, with optional empty-line inclusion.
+* [Word counter](https://word-counter-free-online.mytools.help/) — Count words in text instantly.
+* [Duplicated words counter](https://duplicated-words-counter.mytools.help/) — Find duplicated and unique words in text.
+* [Unique symbol counter](https://unique-symbol-counter.mytools.help/) — See how many times each symbol appears.
+* [Estimated reading time](https://estimated-reading-time.mytools.help/) — Estimate reading time for desktop or mobile reading.
+* [Text and number shuffle randomizer](https://text-number-shuffle-randomizer.mytools.help/) — Randomize newline-separated text or numbers.
 
 More tools are added regularly.
 
