@@ -3,8 +3,8 @@
   "cacheControl": "public, max-age=31536000, immutable",
   "contentType": "application/octet-stream",
   "sourceCatalog": "template/tools/text-to-speech/voices-manifest.json",
-  "objectCount": 157,
-  "totalBytes": 2567267057,
+  "objectCount": 184,
+  "totalBytes": 2581369585,
   "objects": [
     {
       "key": "kitten-tts-2-mini-config.json",
@@ -349,6 +349,12 @@
       "sha256": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478"
     },
     {
+      "key": "kokoro-v1.0.0-voice-af.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af.bin",
+      "sizeBytes": 524288,
+      "sha256": "a4f11d9d055a12bfa0db2668a3e4f0ef8fd1f1ccca69494479718e44dbf9e41a"
+    },
+    {
       "key": "kokoro-v1.0.0-voice-af_alloy.bin",
       "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_alloy.bin",
       "sizeBytes": 522240,
@@ -515,6 +521,162 @@
       "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-bm_lewis.bin",
       "sizeBytes": 522240,
       "sha256": "b8f671cef828c30e66fdf0b0756a76bba58f6bb3398cbbf27058642acbcedb97"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-ef_dora.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-ef_dora.bin",
+      "sizeBytes": 522240,
+      "sha256": "f66ec66bd295acb18372e37008533a9a3228483ccd294e7538d5d9294ac9a532"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-em_alex.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-em_alex.bin",
+      "sizeBytes": 522240,
+      "sha256": "27809e9eafdcbcfff90a3016c697568676531de2a2c39cee29c96c7bd6b83e95"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-em_santa.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-em_santa.bin",
+      "sizeBytes": 522240,
+      "sha256": "ad43b774e1ca24d05c6161297d8aeb770ac3d29bb95daf516727af5f7d543683"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-ff_siwis.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-ff_siwis.bin",
+      "sizeBytes": 522240,
+      "sha256": "a35f5675ad08948e326ae75fd0ea16ba5d0042e4f76b5f3d1df77d0a48c54861"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-hf_alpha.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-hf_alpha.bin",
+      "sizeBytes": 522240,
+      "sha256": "040be6a4425411cc01fda5fd06693c76bfa78572632852bc8cda9c99232ffb56"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-hf_beta.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-hf_beta.bin",
+      "sizeBytes": 522240,
+      "sha256": "cd83ae0bb9b2e4e4fb92b4973bd8d1822ca0036d3c498bf4fc89aa8e33917cc7"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-hm_omega.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-hm_omega.bin",
+      "sizeBytes": 522240,
+      "sha256": "b02d9222d9ed00ce26b302173a862c2c93f96cc40b5c422b8d14910b9ff34137"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-hm_psi.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-hm_psi.bin",
+      "sizeBytes": 522240,
+      "sha256": "644daf88ba8aeb7bd08950bbdcd4453bb280864e49dc4df93fabc6be32e03f37"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-if_sara.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-if_sara.bin",
+      "sizeBytes": 522240,
+      "sha256": "409b69248798fcdc2542330c76953d230710f19b057e59cb82fdc3c4cf71265c"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-im_nicola.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-im_nicola.bin",
+      "sizeBytes": 522240,
+      "sha256": "bc578e510d52a96d6940d46f12e96d7b3df00905dbea075113226d100e6e1ab0"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-jf_alpha.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-jf_alpha.bin",
+      "sizeBytes": 522240,
+      "sha256": "56b479360aad9f367aeb8cef908f9201cf48b4555e488c5f4590c9dfcd978bb6"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-jf_gongitsune.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-jf_gongitsune.bin",
+      "sizeBytes": 522240,
+      "sha256": "0f1181f3772d27b7c12aaf4bcd71e31b186c4146e330d074a3dc64ee392af396"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-jf_nezumi.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-jf_nezumi.bin",
+      "sizeBytes": 522240,
+      "sha256": "13cb71eebb0b48739d444558322aa35a8c9a489b80e1e631f14d2e6aea93026b"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-jf_tebukuro.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-jf_tebukuro.bin",
+      "sizeBytes": 522240,
+      "sha256": "29c6c0561b4288d59639677bebe7533c919743d5ea68d0d2ae992644beea6696"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-jm_kumo.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-jm_kumo.bin",
+      "sizeBytes": 522240,
+      "sha256": "09e959d239724c734d65661f06f14cdabcddfd476bfaaad905a937099ae9e64f"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-pf_dora.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-pf_dora.bin",
+      "sizeBytes": 522240,
+      "sha256": "3da7b5b2d91847ebf5646f57631af6ececae3c29a89cd300f06edf9aa6cfe9ee"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-pm_alex.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-pm_alex.bin",
+      "sizeBytes": 522240,
+      "sha256": "0175c753f59c54e7fd5a995bedef0c5ff2fb67e0043dd3dcb2ae74ec2acbeb2a"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-pm_santa.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-pm_santa.bin",
+      "sizeBytes": 522240,
+      "sha256": "8b012db3185778afe2e45a62cbad69db73021774fe68dda634bcc748a982eede"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-zf_xiaobei.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-zf_xiaobei.bin",
+      "sizeBytes": 522240,
+      "sha256": "5dde6e1c9c4f12c8b327bc29c0cee361a23b52b952c04636858ba637ec66e640"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-zf_xiaoni.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-zf_xiaoni.bin",
+      "sizeBytes": 522240,
+      "sha256": "08892b62a39af0a615cd0581238db7e19e44c578e8fa0bfd0e586e93327d9cba"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-zf_xiaoxiao.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-zf_xiaoxiao.bin",
+      "sizeBytes": 522240,
+      "sha256": "03adb5d5e3ddd88b047954e974e651cb0a4b524c985057e5d872e962c7be1169"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-zf_xiaoyi.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-zf_xiaoyi.bin",
+      "sizeBytes": 522240,
+      "sha256": "bc1555c5c486099196ac254bae5e0bb543c121952a3092f50b7d8724f1bc36b3"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-zm_yunjian.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-zm_yunjian.bin",
+      "sizeBytes": 522240,
+      "sha256": "de48a00bdbf3649f07162269a2b6e0513604389bfac8a2e6c75cb34b323ad6fa"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-zm_yunxi.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-zm_yunxi.bin",
+      "sizeBytes": 522240,
+      "sha256": "7243892fb4e560d47014090ddf010f8b8b790f3c6b029ff82b2ac06aa4e27c8b"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-zm_yunxia.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-zm_yunxia.bin",
+      "sizeBytes": 522240,
+      "sha256": "6b2b8fc15b3df19a368daebe5c581c7fabf433ee5b8a17ffd6b3d723cff8936d"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-zm_yunyang.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-zm_yunyang.bin",
+      "sizeBytes": 522240,
+      "sha256": "261e2c89470534dbbcb8fd98b8fdc495ec94063d9bb6c8277f7be43cccba3f42"
     },
     {
       "key": "piper-ar_JO-clartts-medium.onnx",
