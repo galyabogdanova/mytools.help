@@ -1,0 +1,784 @@
+{
+  "bucket": "mytools-voices",
+  "cacheControl": "public, max-age=31536000, immutable",
+  "contentType": "application/octet-stream",
+  "sourceCatalog": "template/tools/text-to-speech/voices-manifest.json",
+  "objectCount": 129,
+  "totalBytes": 2567085834,
+  "objects": [
+    {
+      "key": "kitten-tts-2-mini-config.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-config.json",
+      "sizeBytes": 18475,
+      "sha256": "fb960637bf495a6cd363044ca4fb5d358cb7eba7fb3eb233c1914455f64e72fa"
+    },
+    {
+      "key": "kitten-tts-2-mini-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-int4.onnx",
+      "sizeBytes": 47468831,
+      "sha256": "1b81e037d2381934d1c3d13dd63b5cbf7243cf78273d4135b5aa7288ff93d2a8"
+    },
+    {
+      "key": "kitten-tts-2-mini-vocab.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-vocab.json",
+      "sizeBytes": 1324,
+      "sha256": "b007200ac2a7973ac25c509f8346815076b9d9f33758cb0bfe4de99e2f58f851"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-da.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-da.npz",
+      "sizeBytes": 1567468,
+      "sha256": "a4d191e87175519bab110aed747ccdb48586455b9c4896aa74c2d269766d8eef"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-de.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-de.npz",
+      "sizeBytes": 6792294,
+      "sha256": "b33f8c44a7f3968ed53aca31666bed9110d5ab0023a75dc69125f3e3218e9a9d"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-en.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-en.npz",
+      "sizeBytes": 5747328,
+      "sha256": "5c18573d075f53f6f218c2056dfc84ad10e976e81e23d55e5a7a6adc6e9135a4"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-es.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-es.npz",
+      "sizeBytes": 6792300,
+      "sha256": "3de943ddab5eeced04a42c732d39152802df01fd94f194181a7bc5bd60d52c3b"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-fi.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-fi.npz",
+      "sizeBytes": 2612426,
+      "sha256": "7764dec2e1e21cae23d623e9b9ccb5d15122f1fbbc582e40fbd57c53e3ce2c73"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-fr.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-fr.npz",
+      "sizeBytes": 4179894,
+      "sha256": "df2f679a9b3b73b6b3cf14003a782804db1a22985f68f3912859598249dcd79e"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-hi.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-hi.npz",
+      "sizeBytes": 2089954,
+      "sha256": "ce6d14445f10b16347daa9385f411d87f8cc73d989f5467c0fd975abdf906329"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-it.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-it.npz",
+      "sizeBytes": 6792298,
+      "sha256": "1c9d98962dd50e240450d5316a1ad80f32d67f9b2919c9419422359d1c4333d6"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-ja.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-ja.npz",
+      "sizeBytes": 2612432,
+      "sha256": "17293773d30660c39120541586451aa66c0a8e8b58590e38381e22dc1bf6d271"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-ko.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-ko.npz",
+      "sizeBytes": 1567476,
+      "sha256": "d3d5295000153ad90f7a321769cd4647b8db42612feaf6e3d6e765f1c35b9daf"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-nl.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-nl.npz",
+      "sizeBytes": 2612428,
+      "sha256": "d1862bfe3554d1c47d22dc44ed943335ba695cbbe6d5324a129365fadf22238d"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-pt.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-pt.npz",
+      "sizeBytes": 6792306,
+      "sha256": "83dc34bca3e2c454548d8d63cda7830aa22748cc1a0643fa5bdac445fe8f4f57"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-ru.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-ru.npz",
+      "sizeBytes": 6792308,
+      "sha256": "f998f1fce7b19a0714c47b99aaaa06c8ab94be13e1dfb3acf8a6a6c2b97a05f2"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-sv.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-sv.npz",
+      "sizeBytes": 1567468,
+      "sha256": "73c6b92a0be1c970bd0334b0099a57354057930c40911d17c6dfc0347c6b1cba"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-sw.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-sw.npz",
+      "sizeBytes": 2089952,
+      "sha256": "809450b8dc88cae0e042ad935c1e5751b9a2448a2251c51f29285cc6d3f46e09"
+    },
+    {
+      "key": "kitten-tts-2-mini-voices-tr.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-mini-voices-tr.npz",
+      "sizeBytes": 1044986,
+      "sha256": "d2af4c7636381c26ad3252002021cbacef130b401e45ed5d4ee079f901b61920"
+    },
+    {
+      "key": "kitten-tts-2-nano-config.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-config.json",
+      "sizeBytes": 21108,
+      "sha256": "165db76ea801f743b41ab922bdb50d0fcd40ea2b03db1dd0c9c3ce240cf73db7"
+    },
+    {
+      "key": "kitten-tts-2-nano-de-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-de-int4.onnx",
+      "sizeBytes": 8832665,
+      "sha256": "74597d6263a5643563fcedbba72b718935524905926cf265d7763746b4799c87"
+    },
+    {
+      "key": "kitten-tts-2-nano-en-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-en-int4.onnx",
+      "sizeBytes": 8832023,
+      "sha256": "f6a5c905c0cdc079c224dd569e934dd7aa1a3fd10b045624b34d3128779c21c2"
+    },
+    {
+      "key": "kitten-tts-2-nano-es-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-es-int4.onnx",
+      "sizeBytes": 8832919,
+      "sha256": "297a4206f32ff99b235916f633cd0b6d9838e0eed2280c2b12b418448c97995c"
+    },
+    {
+      "key": "kitten-tts-2-nano-fr-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-fr-int4.onnx",
+      "sizeBytes": 8832919,
+      "sha256": "0220989ea1ce4418ea12215d3ab00c77e7718df723db3671b3bf52ae1d40f332"
+    },
+    {
+      "key": "kitten-tts-2-nano-hi-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-hi-int4.onnx",
+      "sizeBytes": 8832665,
+      "sha256": "f3279d0028314d6e3658b80ebbce1dcf28e1f6618925308a25b75315d8870a08"
+    },
+    {
+      "key": "kitten-tts-2-nano-it-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-it-int4.onnx",
+      "sizeBytes": 8832665,
+      "sha256": "b37da4a620fbe0fd2ac64537e46fa90ce5af27d838cb37d4438f6b47247bfa56"
+    },
+    {
+      "key": "kitten-tts-2-nano-pt-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-pt-int4.onnx",
+      "sizeBytes": 8832665,
+      "sha256": "5597ba35140af6742793b05be460818bf88782bb6590ed22e7c944b92017436b"
+    },
+    {
+      "key": "kitten-tts-2-nano-ru-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-ru-int4.onnx",
+      "sizeBytes": 8829593,
+      "sha256": "a699efe6ad0f891e4cb7f79c8c9361dbfac79f8f6fa01748551aa9be46b5c534"
+    },
+    {
+      "key": "kitten-tts-2-nano-vocab.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-vocab.json",
+      "sizeBytes": 1313,
+      "sha256": "f96ba7baac25095152c28d9d23bca33685cd7411aad802f9fb1c9a3d2b06d046"
+    },
+    {
+      "key": "kitten-tts-2-nano-voices-de.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-voices-de.npz",
+      "sizeBytes": 2089942,
+      "sha256": "6e2d792497a0097ce8deec3ec1ead649653dcaf7c1819faadc2789e89ac31827"
+    },
+    {
+      "key": "kitten-tts-2-nano-voices-en.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-voices-en.npz",
+      "sizeBytes": 5224846,
+      "sha256": "8dd673489b0130f23dd32d8c8b7cd49cf454cad029eaa6f0cd8c0f386c374e3e"
+    },
+    {
+      "key": "kitten-tts-2-nano-voices-es.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-voices-es.npz",
+      "sizeBytes": 2089950,
+      "sha256": "e88542f65387a9b00700ba0b65361ac6329cfc35a97386a6cd232267f8e50052"
+    },
+    {
+      "key": "kitten-tts-2-nano-voices-fr.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-voices-fr.npz",
+      "sizeBytes": 1567482,
+      "sha256": "0ea74dde2948acc3a5e7ebb664a2cbc0e7c6d021ffdaf3edbbb1707a35355c22"
+    },
+    {
+      "key": "kitten-tts-2-nano-voices-hi.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-voices-hi.npz",
+      "sizeBytes": 2089954,
+      "sha256": "10a0e6474419bfda843adede81ca3cb22cfd428319a40979ecb26761fb2cce3d"
+    },
+    {
+      "key": "kitten-tts-2-nano-voices-it.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-voices-it.npz",
+      "sizeBytes": 2089974,
+      "sha256": "314a0321a0764c0af60b59b71db4b2df276eb0013a797e51a03fabec6fcb9355"
+    },
+    {
+      "key": "kitten-tts-2-nano-voices-pt.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-voices-pt.npz",
+      "sizeBytes": 2089960,
+      "sha256": "080d85a7f4d3b3ab5deb83bd7f4ba3278ef040a0be86b743ca80ad4a9e277807"
+    },
+    {
+      "key": "kitten-tts-2-nano-voices-ru.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-nano-voices-ru.npz",
+      "sizeBytes": 2089956,
+      "sha256": "833bb1d28a719c0ce4fd969bf1377ea03099fa1e6714949e0df5b0fd5c1bebe7"
+    },
+    {
+      "key": "kitten-tts-2-pico-config.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-config.json",
+      "sizeBytes": 20304,
+      "sha256": "1600abd72549d49eca909e12778e3562a7999f2aa90686072952f48a427a63b2"
+    },
+    {
+      "key": "kitten-tts-2-pico-de-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-de-int4.onnx",
+      "sizeBytes": 3967605,
+      "sha256": "d74476524bc0e241b376544e9f39d2cec34992eb322e451d239161c89f521e4d"
+    },
+    {
+      "key": "kitten-tts-2-pico-en-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-en-int4.onnx",
+      "sizeBytes": 3969655,
+      "sha256": "9751511ba5d5311dd8557967af92bf437f57dfe490bf8a2c135d8f85359b4f58"
+    },
+    {
+      "key": "kitten-tts-2-pico-es-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-es-int4.onnx",
+      "sizeBytes": 3967605,
+      "sha256": "53b72529e05b3bd92c754185cada01b9414947a6795a24540d792dcf2b7ad92c"
+    },
+    {
+      "key": "kitten-tts-2-pico-fr-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-fr-int4.onnx",
+      "sizeBytes": 3968631,
+      "sha256": "6932f046d24dcc294c039f4a9b1605e609d66fd764996b9022f67181bbd4615a"
+    },
+    {
+      "key": "kitten-tts-2-pico-hi-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-hi-int4.onnx",
+      "sizeBytes": 3968117,
+      "sha256": "a1a010354b3e3f254dcc4a2d63e2059d40c4185023c4fb7fdf042332e2cf4c3b"
+    },
+    {
+      "key": "kitten-tts-2-pico-it-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-it-int4.onnx",
+      "sizeBytes": 3967605,
+      "sha256": "815a01b7ab3abdae2b2f862fdb916c345c1ac7d0a676eff3da9c609cdd4211af"
+    },
+    {
+      "key": "kitten-tts-2-pico-pt-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-pt-int4.onnx",
+      "sizeBytes": 3967605,
+      "sha256": "855485098ed1e5151109b6683358c2a1071308d57e98697a1415ba93a17eed2c"
+    },
+    {
+      "key": "kitten-tts-2-pico-ru-int4.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-ru-int4.onnx",
+      "sizeBytes": 3966773,
+      "sha256": "cc9f192600bfb54d320aa3e08c0eb214d2d029adff290a6f84b2368d51ee2024"
+    },
+    {
+      "key": "kitten-tts-2-pico-vocab.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-vocab.json",
+      "sizeBytes": 1313,
+      "sha256": "f96ba7baac25095152c28d9d23bca33685cd7411aad802f9fb1c9a3d2b06d046"
+    },
+    {
+      "key": "kitten-tts-2-pico-voices-de.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-voices-de.npz",
+      "sizeBytes": 2089942,
+      "sha256": "fc4c7a8548f54e0378aa0d5e1b134a4d13ae9142b095edb2340248dc99a0398f"
+    },
+    {
+      "key": "kitten-tts-2-pico-voices-en.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-voices-en.npz",
+      "sizeBytes": 2089952,
+      "sha256": "48496124eef320b70ccf741d871e401889597d5e14e15e6b2116bdc6100f1a0c"
+    },
+    {
+      "key": "kitten-tts-2-pico-voices-es.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-voices-es.npz",
+      "sizeBytes": 2089950,
+      "sha256": "832e908c27bc7f8e63dbd96e2a9b15c8e45c7c67b9fe2aff27435887ea2e7c07"
+    },
+    {
+      "key": "kitten-tts-2-pico-voices-fr.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-voices-fr.npz",
+      "sizeBytes": 2089952,
+      "sha256": "c5bc25dbe99e0e4823ff52a51edec5bfa06071790b048a928a020e3fbbd93e34"
+    },
+    {
+      "key": "kitten-tts-2-pico-voices-hi.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-voices-hi.npz",
+      "sizeBytes": 1044986,
+      "sha256": "4d79ee747ab9d066dfb825e2125a131af0fa78f921535f839aef0f45a235c701"
+    },
+    {
+      "key": "kitten-tts-2-pico-voices-it.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-voices-it.npz",
+      "sizeBytes": 2089974,
+      "sha256": "a43bcb3ab0b023145645bfd86ff2df3a6d4a254f345bfde8eae49ef209475374"
+    },
+    {
+      "key": "kitten-tts-2-pico-voices-pt.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-voices-pt.npz",
+      "sizeBytes": 2089960,
+      "sha256": "8fcc5244c6e9a6ba48e7c80bf2de490203b75729f2e905abaabce95d74f36ad7"
+    },
+    {
+      "key": "kitten-tts-2-pico-voices-ru.npz",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kitten-tts-2-pico-voices-ru.npz",
+      "sizeBytes": 2089956,
+      "sha256": "76f67e934c4400dbc0f10efb135e8c9011781d0f23286bd45a0a9d29a6c43c3d"
+    },
+    {
+      "key": "kokoro-v1.0.0-config.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-config.json",
+      "sizeBytes": 44,
+      "sha256": "df34b4f930b23447cd4dc410fabfb42eb3f24e803e6c3f97d618fb359380a36f"
+    },
+    {
+      "key": "kokoro-v1.0.0-q8.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-q8.onnx",
+      "sizeBytes": 92361116,
+      "sha256": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-af_alloy.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_alloy.bin",
+      "sizeBytes": 522240,
+      "sha256": "c4a6b876047fd7fb472edf4ebd63cfac7c3b958a7cae7c106e8f038ca6308c45"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-af_aoede.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_aoede.bin",
+      "sizeBytes": 522240,
+      "sha256": "4a004c33430762e2461eedb2013fad808ef4ab3121f5300f554476caf58d8361"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-af_bella.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_bella.bin",
+      "sizeBytes": 522240,
+      "sha256": "f69d836209b78eb8c66e75e3cda491e26ea838a3674257e9d4e5703cbaf55c8b"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-af_heart.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_heart.bin",
+      "sizeBytes": 522240,
+      "sha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-af_jessica.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_jessica.bin",
+      "sizeBytes": 522240,
+      "sha256": "a240a5e3c15b43563d6e923bdca8ef5613a23471d9b77653694012435df23bd8"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-af_kore.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_kore.bin",
+      "sizeBytes": 522240,
+      "sha256": "9be5221b6a941c04b561959b8ff0b06e809444dcc4ab7e75a7b23606f691819e"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-af_nicole.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_nicole.bin",
+      "sizeBytes": 522240,
+      "sha256": "cd2191ab31b914ed7b318416b0e4440fdf392ddad9106a060819aa600a64f59a"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-af_nova.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_nova.bin",
+      "sizeBytes": 522240,
+      "sha256": "18778272caa0d0eebaea251c35fd635f038434f9eee5e691d02a174bd328414f"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-af_river.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_river.bin",
+      "sizeBytes": 522240,
+      "sha256": "00a2bcf82b1d86e8f19902ede58c65ccf6c0e43b44b7d74fad54e5d8933c9c30"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-af_sarah.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_sarah.bin",
+      "sizeBytes": 522240,
+      "sha256": "4409fbc125afabacc615d94db5398d847006a737b0247d6892b7a9a0007a2f0a"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-af_sky.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-af_sky.bin",
+      "sizeBytes": 522240,
+      "sha256": "4435255c9744f3f31659e0d714ab7689bf65d9e77ec1cce060f083912614f0b9"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-am_adam.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-am_adam.bin",
+      "sizeBytes": 522240,
+      "sha256": "162b035ed91cfc48b6046982184c645f72edcdd1b82843347f605d7bf7b15716"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-am_echo.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-am_echo.bin",
+      "sizeBytes": 522240,
+      "sha256": "3968b92c3c4cd1c4416dbded36c13eaa388a90d5788d02a13e4d781f5f8cf3c3"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-am_eric.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-am_eric.bin",
+      "sizeBytes": 522240,
+      "sha256": "e8b5be17edd1e3636901ce7598baafe2dc8dd8ff707a0c23bf9e461add7e2832"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-am_fenrir.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-am_fenrir.bin",
+      "sizeBytes": 522240,
+      "sha256": "c27989f741f7ee34d273a39d8a595cc0837d35f5ced9a29b7cc162614616df43"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-am_liam.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-am_liam.bin",
+      "sizeBytes": 522240,
+      "sha256": "52403be32fd047c6a44517cb0bcd6b134f2a18baa73e70ef41651e0eab921ade"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-am_michael.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-am_michael.bin",
+      "sizeBytes": 522240,
+      "sha256": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-am_onyx.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-am_onyx.bin",
+      "sizeBytes": 522240,
+      "sha256": "da5d135b424164916d75a68ffb4c2abce3d7d5ccc82dd1ee6cf447ce286145e6"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-am_puck.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-am_puck.bin",
+      "sizeBytes": 522240,
+      "sha256": "fcf73c989033e9233e0b98713eca600c8c74dcc1614b37009d5450ff4a2274a0"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-am_santa.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-am_santa.bin",
+      "sizeBytes": 522240,
+      "sha256": "61150cf726ab6c5ed7a99f90a304f91f5a72c00c592e89ec94e5df11c319227a"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-bf_alice.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-bf_alice.bin",
+      "sizeBytes": 522240,
+      "sha256": "08afa6ba24da61ea5e8efa139e5aadc938d83f0a6da5a900adaf763ac1da5573"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-bf_emma.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-bf_emma.bin",
+      "sizeBytes": 522240,
+      "sha256": "669fe0647f9dd04fcab92f1439a40eeb4c8b4ab1f82e4996fe3d918ce4a63b73"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-bf_isabella.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-bf_isabella.bin",
+      "sizeBytes": 522240,
+      "sha256": "3754352c4aaa46d17f27654ab7518d65b62ad6163a0f55a5f4330c2da2c4e94f"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-bf_lily.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-bf_lily.bin",
+      "sizeBytes": 522240,
+      "sha256": "5e0ee32ebe64a467124976b14e69590746f1c4ce41a12b587a50c862edfea335"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-bm_daniel.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-bm_daniel.bin",
+      "sizeBytes": 522240,
+      "sha256": "6b3194bbceffb746733cbc22c8f593dd44e401a71d53895a2dca891bc595a1e8"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-bm_fable.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-bm_fable.bin",
+      "sizeBytes": 522240,
+      "sha256": "f889083196807b4adb15e9204252165f503b8d33d3982e681c52443c49d798f1"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-bm_george.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-bm_george.bin",
+      "sizeBytes": 522240,
+      "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+    },
+    {
+      "key": "kokoro-v1.0.0-voice-bm_lewis.bin",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/kokoro-v1.0.0-voice-bm_lewis.bin",
+      "sizeBytes": 522240,
+      "sha256": "b8f671cef828c30e66fdf0b0756a76bba58f6bb3398cbbf27058642acbcedb97"
+    },
+    {
+      "key": "piper-ar_JO-clartts-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-ar_JO-clartts-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "51b34b7b88800a6c76ec6e7ea9a6f968b7c8a76803ca7cf4410b0fc801bc8a09"
+    },
+    {
+      "key": "piper-cs_CZ-jirka-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-cs_CZ-jirka-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "9bc0b76bb8f26e1d542bf7ed2ce8a6c764605a5f6edcc7663bd637d0b684c5d9"
+    },
+    {
+      "key": "piper-da_DK-talesyntese-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-da_DK-talesyntese-medium.onnx",
+      "sizeBytes": 63201294,
+      "sha256": "b9271efd25f7b8494bbd28d48dd675c8c119daa284f3ee488008935f515f1241"
+    },
+    {
+      "key": "piper-de_DE-thorsten-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-de_DE-thorsten-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "fd270eb3d1ebf91d763f8a0f949b1b1bebdfefaea18c3aaf8577dd34536e064f"
+    },
+    {
+      "key": "piper-en_GB-alba-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_GB-alba-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "1f9da809b6da1ef4190bb5dd6cce4f4af803274539e9cf9e0693085150bac3d7"
+    },
+    {
+      "key": "piper-en_GB-northern_english_male-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_GB-northern_english_male-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "41199d55776c142c151e018cf77bea80ca5f01b7b834f81cd781df5b751bf2fb"
+    },
+    {
+      "key": "piper-en_US-hifi_tts_92-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-hifi_tts_92-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "14d19c09e5b08c9416ef856fd669118f91813b0772714e3d989adbd70f05ff91"
+    },
+    {
+      "key": "piper-en_US-joe-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-joe-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "abf4b998e34045cbd00eaf050de2de620f81ded6eb8b85a24b022a1c2b3f08d2"
+    },
+    {
+      "key": "piper-en_US-kathleen-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-kathleen-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "173115e17ff8efb7aa895a4957fb0bccf7c6d9048d82f8c5821902a68f959cc3"
+    },
+    {
+      "key": "piper-en_US-libritts_r-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-libritts_r-medium.onnx",
+      "sizeBytes": 78580914,
+      "sha256": "10bb85e071d616fcf4071f369f1799d0491492ab3c5d552ec19fb548fac13195"
+    },
+    {
+      "key": "piper-en_US-sam-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-sam-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "c89f55564302e0d0e7e5baa0f45ab21d932018a334cfe6622abe46cc5713ac00"
+    },
+    {
+      "key": "piper-es_ES-davefx-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-es_ES-davefx-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "d2c9224e122321aac3c33343957fff4d0f465226cb74c66b0f520ca3f8c0dd07"
+    },
+    {
+      "key": "piper-es_MX-claude-high.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-es_MX-claude-high.onnx",
+      "sizeBytes": 63122309,
+      "sha256": "3ef40a71ea63852cd8ab7e6fa7d2ecdcfa67a0b47c9c48e3f10e02ee02083ea0"
+    },
+    {
+      "key": "piper-fi_FI-harri-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-fi_FI-harri-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "315cd970fc5e3dbae98998cbe9926527196c0a3ebdc7e02e21bd9e7325fd085b"
+    },
+    {
+      "key": "piper-fr_FR-siwis-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-fr_FR-siwis-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "b1d946fd68d0347155fa59bce0a018924abbef3c1561181db45ca463d83963ef"
+    },
+    {
+      "key": "piper-fr_FR-upmc-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-fr_FR-upmc-medium.onnx",
+      "sizeBytes": 76753841,
+      "sha256": "5fb1f33170653efe62f5d209d7c89743c5402e24e6010cb0b66cd39ec836e315"
+    },
+    {
+      "key": "piper-hu_HU-anna-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-hu_HU-anna-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "134086669d0c0565672a4d9db812d8a8578d8dfc8f675a3f730456cf535bd1f2"
+    },
+    {
+      "key": "piper-it_IT-paola-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-it_IT-paola-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "f9b8658aa8c01f8280aa88488f6e7643a639b6225a81514c40440a01f6364a20"
+    },
+    {
+      "key": "piper-ja_JP-kokoro-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-ja_JP-kokoro-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "7212b8a3da662970fe3780f76b9c7a3e385a329914140a5c7102eee6a1c35742"
+    },
+    {
+      "key": "piper-nl_NL-mls-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-nl_NL-mls-medium.onnx",
+      "sizeBytes": 76584246,
+      "sha256": "88312e0fbf505b87caf2373d94c1384892e86b1bf2ee482cf65dc8ba179cc7d3"
+    },
+    {
+      "key": "piper-no_NO-talesyntese-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-no_NO-talesyntese-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "f5f33d4e2a67cbef7cc5bab6d4b773a815e6a5cb02438509ea9b7493696f539f"
+    },
+    {
+      "key": "piper-pl_PL-darkman-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-pl_PL-darkman-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "cf757ee307e3a7c23d5d8f69934deab51683d01c1c6be376d3e13146020f1530"
+    },
+    {
+      "key": "piper-pt_BR-faber-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-pt_BR-faber-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "75e913eb463db0b6ac7ddf68d3e4c9ac19ace36dc3b710a81039b448352b8ffc"
+    },
+    {
+      "key": "piper-ro_RO-mihai-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-ro_RO-mihai-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "ac9e1be65c059279c53500f11e8c276657c7e48a2d33b733add35dbe75748e29"
+    },
+    {
+      "key": "piper-ru_RU-dmitri-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-ru_RU-dmitri-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "9ed9941bac7373f2ec1be36627e0e71a349a59ca5522d4363fd50701db05193a"
+    },
+    {
+      "key": "piper-sv_SE-nst-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-sv_SE-nst-medium.onnx",
+      "sizeBytes": 63104526,
+      "sha256": "df011f56825a59dd1efc080c38a65a1ef70407e60f63050e9246f43a3d7e471e"
+    },
+    {
+      "key": "piper-vi_VN-vais1000-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-vi_VN-vais1000-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "0567643f67b8329a46b3f0b549befc58e1e7e21ef558677768068d23a41d8471"
+    },
+    {
+      "key": "piper-zh_CN-chaowen-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-zh_CN-chaowen-medium.onnx",
+      "sizeBytes": 63221984,
+      "sha256": "83a5268616ad0aa2d3e2b67158824b5e23b24e0973473ce28859c059457b824e"
+    },
+    {
+      "key": "supertonic-3-duration_predictor.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-duration_predictor.onnx",
+      "sizeBytes": 3700147,
+      "sha256": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db"
+    },
+    {
+      "key": "supertonic-3-style-F1.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-style-F1.json",
+      "sizeBytes": 292046,
+      "sha256": "bbdec6ee00231c2c742ad05483df5334cab3b52fda3ba38e6a07059c4563dbc2"
+    },
+    {
+      "key": "supertonic-3-style-F2.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-style-F2.json",
+      "sizeBytes": 292423,
+      "sha256": "7c722c6a72707b1a77f035d67f0d1351ba187738e06f7683e8c72b1df3477fc6"
+    },
+    {
+      "key": "supertonic-3-style-F3.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-style-F3.json",
+      "sizeBytes": 290794,
+      "sha256": "12f6ef2573baa2defa1128069cb59f203e3ab67c92af77b42df8a0e3a2f7c6ab"
+    },
+    {
+      "key": "supertonic-3-style-F4.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-style-F4.json",
+      "sizeBytes": 291808,
+      "sha256": "c2fa764c1225a76dfc3e2c73e8aa4f70d9ee48793860eb34c295fff01c2e032b"
+    },
+    {
+      "key": "supertonic-3-style-F5.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-style-F5.json",
+      "sizeBytes": 291479,
+      "sha256": "45966e73316415626cf41a7d1c6f3b4c70dbc1ba2bee5c1978ef0ce33244fc8d"
+    },
+    {
+      "key": "supertonic-3-style-M1.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-style-M1.json",
+      "sizeBytes": 291748,
+      "sha256": "e35604687f5d23694b8e91593a93eec0e4eca6c0b02bb8ed69139ab2ea6b0a5b"
+    },
+    {
+      "key": "supertonic-3-style-M2.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-style-M2.json",
+      "sizeBytes": 292055,
+      "sha256": "b76cbf62bac707c710cf0ae5aba5e31eea1a6339a9734bfae33ab98499534a50"
+    },
+    {
+      "key": "supertonic-3-style-M3.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-style-M3.json",
+      "sizeBytes": 290198,
+      "sha256": "ea1ac35ccb91b0d7ecad533a2fbd0eec10c91513d8951e3b25fbba99954e159b"
+    },
+    {
+      "key": "supertonic-3-style-M4.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-style-M4.json",
+      "sizeBytes": 291522,
+      "sha256": "ca8eefad4fcd989c9379032ff3e50738adc547eeb5e221b82593a6d7b3bac303"
+    },
+    {
+      "key": "supertonic-3-style-M5.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-style-M5.json",
+      "sizeBytes": 291469,
+      "sha256": "dd22b92740314321f8ae11c5e87f8dd60d060f15dd3a632b5adf77f471f77af2"
+    },
+    {
+      "key": "supertonic-3-text_encoder.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-text_encoder.onnx",
+      "sizeBytes": 36416150,
+      "sha256": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff"
+    },
+    {
+      "key": "supertonic-3-tts.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-tts.json",
+      "sizeBytes": 8253,
+      "sha256": "42078d3aef1cd43ab43021f3c54f47d2d75ceb4e75f627f118890128b06a0d09"
+    },
+    {
+      "key": "supertonic-3-unicode_indexer.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-unicode_indexer.json",
+      "sizeBytes": 277676,
+      "sha256": "9bf7346e43883a81f8645c81224f786d43c5b57f3641f6e7671a7d6c493cb24f"
+    },
+    {
+      "key": "supertonic-3-vector_estimator.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-vector_estimator.onnx",
+      "sizeBytes": 256534781,
+      "sha256": "883ac868ea0275ef0e991524dc64f16b3c0376efd7c320af6b53f5b780d7c61c"
+    },
+    {
+      "key": "supertonic-3-vocoder.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/supertonic-3-vocoder.onnx",
+      "sizeBytes": 101424195,
+      "sha256": "085de76dd8e8d5836d6ca66826601f615939218f90e519f70ee8a36ed2a4c4ba"
+    }
+  ]
+}

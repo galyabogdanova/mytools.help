@@ -1,0 +1,61 @@
+name: Upload TTS weights to Hugging Face
+
+# Mirrors the selected TTS assets from this repo's release (tts-models-v1.0.0)
+# into the Hugging Face model repo AletheiaTech/mytools.help, on GitHub's
+# bandwidth so a slow local connection is never involved.
+#
+# Required repository secret:
+#   HF_TOKEN  Hugging Face write token scoped to AletheiaTech/mytools.help
+#
+# The local gitignored `.config` file (HF_TOKEN=...) is for local runs only and
+# is never committed; Actions uses the secret above.
+#
+# Idempotent: files already in the Hub repo with matching sha256 (LFS) or size
+# (small blobs) are skipped; every download is sha256-verified before upload and
+# the full set is re-verified afterwards.
+
+on:
+  workflow_dispatch:
+    inputs:
+      repo_id:
+        description: Hugging Face model repo to mirror into
+        required: true
+        default: AletheiaTech/mytools.help
+      force:
+        description: Re-upload even when the remote file already matches
+        type: boolean
+        default: false
+      dry_run:
+        description: Report what would upload; transfer nothing
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hf-weights-upload
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install huggingface_hub
+        run: pip install "huggingface_hub>=1.0"
+
+      - name: Mirror release assets to the Hub
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python .github/tts-mirror/upload-weights-to-hf.py \
+            --repo "${{ inputs.repo_id }}" \
+            ${{ inputs.force && '--force' || '' }} \
+            ${{ inputs.dry_run && '--dry-run' || '' }}
