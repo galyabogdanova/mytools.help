@@ -1,10 +1,8 @@
 {
-  "bucket": "mytools-voices",
-  "cacheControl": "public, max-age=31536000, immutable",
-  "contentType": "application/octet-stream",
+  "origin": "https://huggingface.co/AletheiaTech/mytools.help",
   "sourceCatalog": "template/tools/text-to-speech/voices-manifest.json",
-  "objectCount": 184,
-  "totalBytes": 2581369585,
+  "objectCount": 196,
+  "totalBytes": 3063515612,
   "objects": [
     {
       "key": "kitten-tts-2-mini-config.json",
@@ -739,6 +737,18 @@
       "sha256": "ed4b1f015a8aae5eb26d4bdeed7b712c660f5698a0dd954aa6df9c8be60b900b"
     },
     {
+      "key": "piper-en_GB-cori-high.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_GB-cori-high.onnx",
+      "sizeBytes": 114219352,
+      "sha256": "470b4dd634c98f8a4850d7626ffc3dfc90774628eeef6605a6dd8f88f30a5903"
+    },
+    {
+      "key": "piper-en_GB-cori-high.onnx.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_GB-cori-high.onnx.json",
+      "sizeBytes": 4963,
+      "sha256": "9e7fb5b5671612c22f3c81cbe46c1ae87b031a4632bcb509e499dad6f1e2adec"
+    },
+    {
       "key": "piper-en_GB-northern_english_male-medium.onnx",
       "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_GB-northern_english_male-medium.onnx",
       "sizeBytes": 63221984,
@@ -749,6 +759,18 @@
       "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_GB-northern_english_male-medium.onnx.json",
       "sizeBytes": 6267,
       "sha256": "0159d481609238e47e31114496d004b86d7b49d1f95a81adfb6e5ff758d99013"
+    },
+    {
+      "key": "piper-en_US-bryce-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-bryce-medium.onnx",
+      "sizeBytes": 63531379,
+      "sha256": "dc9caa6c313199ffb5ac698b6e542fa6cba388aeaf2731e25262e33b9810aef1"
+    },
+    {
+      "key": "piper-en_US-bryce-medium.onnx.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-bryce-medium.onnx.json",
+      "sizeBytes": 4966,
+      "sha256": "7ceb1bc4af6d4e41b6d1edbb86c67e91e01eaa71f66db4cd0ae92ac704d415be"
     },
     {
       "key": "piper-en_US-hifi_tts_92-medium.onnx",
@@ -775,6 +797,30 @@
       "sha256": "9b91a652090ffa8a49e36569afa9acc8ead2b3a22a950e8e6ca11914f3e85d56"
     },
     {
+      "key": "piper-en_US-john-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-john-medium.onnx",
+      "sizeBytes": 63531379,
+      "sha256": "789c6c875726e627ddee93d51d8727859abe9c091c3d141591f4b83c2072e988"
+    },
+    {
+      "key": "piper-en_US-john-medium.onnx.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-john-medium.onnx.json",
+      "sizeBytes": 4965,
+      "sha256": "af60f177b6b550f3d7a302720c0fb89e7f94a82b5dca464775ef63b1c69ba09a"
+    },
+    {
+      "key": "piper-en_US-kathleen-low.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-kathleen-low.onnx",
+      "sizeBytes": 63104526,
+      "sha256": "87adf17f5326bc0782282147a8b9788406236245f0f9b0e68dacb651bc1de8b6"
+    },
+    {
+      "key": "piper-en_US-kathleen-low.onnx.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-kathleen-low.onnx.json",
+      "sizeBytes": 4169,
+      "sha256": "39ebab88416edce0f63781754651788620cb97b9bb73ddf3c01f28e29a648feb"
+    },
+    {
       "key": "piper-en_US-kathleen-medium.onnx",
       "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-kathleen-medium.onnx",
       "sizeBytes": 63221984,
@@ -797,6 +843,30 @@
       "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-libritts_r-medium.onnx.json",
       "sizeBytes": 20123,
       "sha256": "b471dc60d2d8335e819c393d196d6fbf792817f40051257b269878505bc9afb3"
+    },
+    {
+      "key": "piper-en_US-ljspeech-high.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-ljspeech-high.onnx",
+      "sizeBytes": 114199011,
+      "sha256": "5d4f08ba6a2a48c44592eed3ce56bf85e9de3dd4e20df90541ae68a8310c029a"
+    },
+    {
+      "key": "piper-en_US-ljspeech-high.onnx.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-ljspeech-high.onnx.json",
+      "sizeBytes": 4970,
+      "sha256": "7e1f4634af596d83cca997fb7a931ba80b70f8a316a2655ee69c55365e0ace14"
+    },
+    {
+      "key": "piper-en_US-norman-medium.onnx",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-norman-medium.onnx",
+      "sizeBytes": 63531379,
+      "sha256": "b9739443232a80a59c7d18810dd856899bf16a7964725f5ab81ea49b1351cb71"
+    },
+    {
+      "key": "piper-en_US-norman-medium.onnx.json",
+      "url": "https://github.com/galyabogdanova/mytools.help/releases/download/tts-models-v1.0.0/piper-en_US-norman-medium.onnx.json",
+      "sizeBytes": 4968,
+      "sha256": "6c2db7f558a4a8deb9fe822583c1c5105f6c4e834dd0f9de8ad17a888ee9fe1d"
     },
     {
       "key": "piper-en_US-sam-medium.onnx",
